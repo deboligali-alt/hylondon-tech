@@ -2,7 +2,18 @@ import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { projects } from "@/data";
 
-export const metadata: Metadata = { title: "Projects" };
+export const metadata: Metadata = {
+  title: "Our Projects | Website & Software Development Portfolio",
+  description:
+    "Explore selected projects by Hylondon Tech, showcasing website development, digital experiences and custom software solutions.",
+  openGraph: {
+    title: "Projects | Hylondon Tech",
+    description:
+      "Explore websites and digital solutions built by Hylondon Tech.",
+    url: "https://hylondon-tech.vercel.app/projects",
+    type: "website",
+  },
+};
 
 export default function ProjectsPage() {
   return (

@@ -2,7 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
-export const metadata: Metadata = { title: "About" };
+export const metadata: Metadata = {
+  title: "About Hylondon Tech | Our Story & Approach",
+  description:
+    "Learn about Hylondon Tech, a technology studio building modern websites, custom business applications and practical automation solutions for growing businesses.",
+  openGraph: {
+    title: "About Hylondon Tech",
+    description:
+      "Meet Hylondon Tech and discover our approach to building useful websites, business systems and automation solutions.",
+    url: "https://hylondon-tech.vercel.app/about",
+    type: "website",
+  },
+};
 
 export default function AboutPage() {
   return (

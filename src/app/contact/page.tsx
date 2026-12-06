@@ -2,7 +2,18 @@ import type { Metadata } from "next";
 import { Mail, MapPin } from "lucide-react";
 import ContactForm from "@/components/contact-form";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata: Metadata = {
+  title: "Contact Hylondon Tech | Start a Project",
+  description:
+    "Contact Hylondon Tech to discuss website development, custom business systems or AI automation for your business. Available for projects in Nigeria and worldwide.",
+  openGraph: {
+    title: "Contact Hylondon Tech",
+    description:
+      "Have a project in mind? Get in touch with Hylondon Tech to discuss your next website, software or automation project.",
+    url: "https://hylondon-tech.vercel.app/contact",
+    type: "website",
+  },
+};
 
 export default function ContactPage() {
   return (

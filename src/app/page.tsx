@@ -1,6 +1,22 @@
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUpRight, Bot, Code2, Layers3, Sparkles, Workflow } from "lucide-react";
 import { projects, services } from "@/data";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Hylondon Tech | Website Development, Software & AI Automation",
+  description:
+    "Hylondon Tech builds modern websites, custom business systems and AI-powered automation solutions for businesses in Nigeria and worldwide.",
+  openGraph: {
+    title: "Hylondon Tech | Technology that moves business forward",
+    description:
+      "We design and build modern websites, intelligent business systems and practical automation that help businesses work smarter.",
+    url: "https://hylondon-tech.vercel.app",
+    siteName: "Hylondon Tech",
+    locale: "en_NG",
+    type: "website",
+  },
+};
 
 export default function HomePage() {
   return (
@@ -81,7 +97,11 @@ export default function HomePage() {
             {projects.map((project, index) => (
               <article className="work-card" key={project.name}>
                 <a className="work-image" href={project.url} target="_blank" rel="noreferrer">
-                  <img src={project.image} alt={`${project.name} project preview`} />
+                  <img
+                    src={project.image}
+                    alt={`Screenshot of ${project.name}, a ${project.category} project`}
+                    loading="lazy"
+                  />
                   <span className="work-index">0{index + 1}</span>
                   <span className="work-open"><ArrowUpRight size={20} /></span>
                 </a>

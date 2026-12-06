@@ -3,7 +3,18 @@ import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
 import { services } from "@/data";
 
-export const metadata: Metadata = { title: "Services" };
+export const metadata: Metadata = {
+  title: "Website Development & Business Automation Services",
+  description:
+    "Explore Hylondon Tech's website development, custom business systems and AI automation services for businesses in Nigeria and beyond.",
+  openGraph: {
+    title: "Our Services | Hylondon Tech",
+    description:
+      "Modern websites, custom business systems and practical automation solutions to help businesses grow.",
+    url: "https://hylondon-tech.vercel.app/services",
+    type: "website",
+  },
+};
 
 export default function ServicesPage() {
   return (

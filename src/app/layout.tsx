@@ -1,22 +1,43 @@
+
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "./globals.css";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://hylondon-tech.vercel.app"),
+
   title: {
-    default: "Hylondon Tech | Technology that moves business forward",
-    template: "%s | Hylondon Tech"
+    default: "Hylondon Tech | Website Development & Business Automation",
+    template: "%s | Hylondon Tech",
   },
+
   description:
-    "Hylondon Tech builds modern websites, custom business systems and practical AI automation for growing businesses.",
-  metadataBase: new URL("https://hylondon.vercel.app")
+    "Hylondon Tech builds modern websites, custom business systems and AI-powered automation solutions that help businesses improve operations and grow.",
+
+  applicationName: "Hylondon Tech",
+
+  openGraph: {
+    title: "Hylondon Tech | Technology that moves business forward",
+    description:
+      "We build modern websites, intelligent business systems and automation solutions that help businesses grow.",
+    url: "https://hylondon-tech.vercel.app",
+    siteName: "Hylondon Tech",
+    locale: "en_NG",
+    type: "website",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body className={inter.variable}>
