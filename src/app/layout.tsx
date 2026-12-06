@@ -1,9 +1,10 @@
 
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+// @ts-ignore: Next.js provides CSS side-effect imports during bundling.
+import "./globals.css";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
-
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
